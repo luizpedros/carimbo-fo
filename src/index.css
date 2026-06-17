@@ -1,0 +1,29 @@
+:root {
+  --bg: #0d0f14;
+  --bg2: #13161e;
+  --bg3: #1c2030;
+  --border: rgba(255,255,255,0.08);
+  --border2: rgba(255,255,255,0.15);
+  --accent: #00d4ff;
+  --accent2: #0099bb;
+  --green: #00ff88;
+  --yellow: #ffcc00;
+  --red: #ff4466;
+  --text: #e8f0ff;
+  --text2: #8090b0;
+  --text3: #3a4560;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Barlow Condensed', sans-serif;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+input, select, textarea, button {
+  font-family: inherit;
+}
